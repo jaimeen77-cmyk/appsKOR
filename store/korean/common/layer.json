@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 1247615,
-  "sha256": "68a0b82167a1ead71f36537a0a83fd4ada2023bc1869f8c4194fa64e26b2a39b",
+  "size": 1247636,
+  "sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
   "parts": [
     "part-000",
     "part-001",
@@ -12,5 +12,5 @@
     "part-005",
     "part-006"
   ],
-  "source_commit": "23e128fc4c92d7803ba6daf32ef7c543de31a1d7"
+  "source_commit": "23e128f+891d615"
 }

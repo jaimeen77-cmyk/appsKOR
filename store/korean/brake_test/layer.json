@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 36169,
-  "sha256": "b616580d2f47ecfeeb0fa9fc90d5a92c436b7007ad388c863bd3767ecc3092f5",
+  "size": 36364,
+  "sha256": "ef758fdcce2ad048b602451b11aa83238b018feedfa8dcc640cea8341673859a",
   "parts": [
     "part-000"
   ],
   "id": "brake_test",
   "version": "1.5.28",
   "compiled_version": "1.5.28-ko.1",
-  "common_sha256": "68a0b82167a1ead71f36537a0a83fd4ada2023bc1869f8c4194fa64e26b2a39b",
-  "source_commit": "23e128fc4c92d7803ba6daf32ef7c543de31a1d7",
-  "source_hash": "675e8c84f77c6d051528b2022beb1a8b18e06b2841e95ef53a67ceb56dc02a41"
+  "common_sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
+  "source_commit": "23e128f+891d615",
+  "source_hash": "64bc8854b17cc1f4a96791e38b7375b77b27549e840baeaba4d5eeb6eefb6b79"
 }

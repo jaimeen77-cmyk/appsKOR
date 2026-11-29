@@ -13,6 +13,9 @@ import tarfile
 import tempfile
 
 ROOT = Path(__file__).resolve().parent.parent
+_credit = ROOT / 'kit/localization/credit.ko.json'
+CREDIT_COMMENT = ''.join('// %s\n' % line for line in json.loads(_credit.read_text(encoding='utf-8'))['comment']).encode('utf-8') \
+    if _credit.exists() else b''
 
 
 def module(name, file):
@@ -89,7 +92,8 @@ def check(build=False, car=False):
         assert listing['version'] == source['version']
         assert own['source_hash'] == prepare.inputs(app), 'Korean compiled app is stale: ' + app
         assert files['package/javascript/kit/fonts/korean.json'] == (ROOT / 'kit/localization/fonts/korean.json').read_bytes()
-        assert files['package/javascript/app.js'] == (ROOT / 'apps' / app / 'main.js').read_bytes()
+        # The app's code exactly, after the translation credit's comment lines (kit/localization/credit.ko.json).
+        assert files['package/javascript/app.js'] == CREDIT_COMMENT + (ROOT / 'apps' / app / 'main.js').read_bytes()
         for old, new in zip(source['settings'], spec['settings']):
             assert old['key'] == new['key'] and old['default'] == new['default']
             assert [o[0] for o in old.get('options', [])] == [o[0] for o in new.get('options', [])]
