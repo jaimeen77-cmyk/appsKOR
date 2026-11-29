@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 109847,
-  "sha256": "15602ae15c156bf764801481bb93e51cdaa208c1cb555e5e1891f9b320c0f777",
+  "size": 112855,
+  "sha256": "2785fd5b4c920f7def9201a5bf01a004b5417ce98bee3d8fc4dce4caf4ec93cb",
   "parts": [
     "part-000"
   ],
   "id": "edrive",
-  "version": "2.11.7",
-  "compiled_version": "2.11.7-ko.1",
-  "common_sha256": "c697e2a2e4cbe8d9685c2fe2cf569a22c8a32f6aaae915527382b260c1070eb7",
-  "source_commit": "f54fc27",
-  "source_hash": "cc685bbb499108abec610c2fb1a0556ed9b0eecb0af0a93432fde1135073a7dc"
+  "version": "2.11.11",
+  "compiled_version": "2.11.11-ko.1",
+  "common_sha256": "68a0b82167a1ead71f36537a0a83fd4ada2023bc1869f8c4194fa64e26b2a39b",
+  "source_commit": "23e128fc4c92d7803ba6daf32ef7c543de31a1d7",
+  "source_hash": "e087cee5aa2d530b2c53497c39d7e73ca4341d7cb7a204652a2f2c99b8a3637f"
 }
