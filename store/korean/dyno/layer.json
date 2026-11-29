@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 35588,
-  "sha256": "0ab6d026d8447453a411c06a474cbc88b5c0b0273e23ab7d60e02ccf0c7e46d0",
+  "size": 35883,
+  "sha256": "6e85dd42e527df604c2a6bfac15af99bc17116eb833ee0292f9c0bdd9f12bd0e",
   "parts": [
     "part-000"
   ],
   "id": "dyno",
   "version": "1.6.10",
   "compiled_version": "1.6.10-ko.1",
-  "common_sha256": "68a0b82167a1ead71f36537a0a83fd4ada2023bc1869f8c4194fa64e26b2a39b",
-  "source_commit": "23e128fc4c92d7803ba6daf32ef7c543de31a1d7",
-  "source_hash": "ba89c4a06b3ad43cc2789c124027a3f40096569043027f2818b6cbcf2f64f4f7"
+  "common_sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
+  "source_commit": "23e128f+891d615",
+  "source_hash": "7630145d5243d358b5914aa0f96d489e66e0b0b6793487c0e15a2cc4306b3243"
 }

@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 90550,
-  "sha256": "0693c19b1ce3537f4092f513a51d9c9771035734cb0f25d8093ab12490005054",
+  "size": 90799,
+  "sha256": "74ce16680c98a6601048ddedf5cf79e11513937e74c1b108008184e96bf137af",
   "parts": [
     "part-000"
   ],
   "id": "ambient_config",
   "version": "2.8.4",
   "compiled_version": "2.8.4-ko.1",
-  "common_sha256": "68a0b82167a1ead71f36537a0a83fd4ada2023bc1869f8c4194fa64e26b2a39b",
-  "source_commit": "23e128fc4c92d7803ba6daf32ef7c543de31a1d7",
-  "source_hash": "90670b503210b7565220e54b2834b7005f6535abb8d353b53fac4bbad7326393"
+  "common_sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
+  "source_commit": "23e128f+891d615",
+  "source_hash": "6c0fc2ba8edd69a59be32205ba63ba218cbfd4e1273da7f0016483b17f6695e1"
 }

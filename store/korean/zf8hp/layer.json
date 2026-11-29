@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 33427,
-  "sha256": "d4c0a4a471cb8b44c0fbffc0ef39015a521996295c7fc4b3907a69661619a02c",
+  "size": 33720,
+  "sha256": "27c12e60e830f8640f9fca1c6914d4c884ffb5807bf5ac89db10ef4fe4b09115",
   "parts": [
     "part-000"
   ],
   "id": "zf8hp",
   "version": "1.5.15",
   "compiled_version": "1.5.15-ko.1",
-  "common_sha256": "68a0b82167a1ead71f36537a0a83fd4ada2023bc1869f8c4194fa64e26b2a39b",
-  "source_commit": "23e128fc4c92d7803ba6daf32ef7c543de31a1d7",
-  "source_hash": "ff60722918c783101b16e46037644535b4e3b9a524f8b04d47056e1fa5c34fe7"
+  "common_sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
+  "source_commit": "23e128f+891d615",
+  "source_hash": "93f3e1c348e9fc4dc8a148b9a25e1bfb3b2cdc8b316c0455140b6014dcdbd105"
 }
