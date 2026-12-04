@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 10993975,
-  "sha256": "791b8bbb7ed645a6dd7158f516c6d3ba3ea0dc8ab09583a41380642c51aca8a3",
+  "size": 10993976,
+  "sha256": "63d533b41885d52a2df875cb41e0f6bde3692ee4a7a89d2bd9496b638c2234e2",
   "parts": [
     "part-000",
     "part-001",
@@ -62,9 +62,9 @@
     "part-055"
   ],
   "id": "doom",
-  "version": "1.7.29",
-  "compiled_version": "1.7.29-ko.1",
-  "common_sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
-  "source_commit": "23e128f+891d615",
-  "source_hash": "e6635ad3209542df53051410e607dff5acfe1ce7ccd6616d59755b5b27ab04f4"
+  "version": "1.7.33",
+  "compiled_version": "1.7.33-ko.1",
+  "common_sha256": "a08f21072310d9538981c1738e3c6097c53f532d4b081fe11a2a13c57f2baf5c",
+  "source_commit": "e8231e1",
+  "source_hash": "875ae7dfd289ce315644def13a71fdf1fbeb1277eeb595b1315d6536a923c7d0"
 }

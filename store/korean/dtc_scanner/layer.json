@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 3494617,
-  "sha256": "262dde620fd0a603502370099c72005ec0ff0995d1ca7c546557844ed490e4c4",
+  "size": 3494646,
+  "sha256": "58601e842373fc4fb1fbe4c94711e1291b98f83135f7e627cfc87997270d51e7",
   "parts": [
     "part-000",
     "part-001",
@@ -24,9 +24,9 @@
     "part-017"
   ],
   "id": "dtc_scanner",
-  "version": "2.15.3",
-  "compiled_version": "2.15.3-ko.1",
-  "common_sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
-  "source_commit": "23e128f+891d615",
-  "source_hash": "47b1535ac9d11ff4742d71370da8889bf1b74747236b1421e449a4d3575c6fc2"
+  "version": "2.15.8",
+  "compiled_version": "2.15.8-ko.1",
+  "common_sha256": "a08f21072310d9538981c1738e3c6097c53f532d4b081fe11a2a13c57f2baf5c",
+  "source_commit": "e8231e1",
+  "source_hash": "96f0b6626bd479d9b60b5f4e9c5c610d8789f45711c054cfa0a188fa88484b78"
 }
