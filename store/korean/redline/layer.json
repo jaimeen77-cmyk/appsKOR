@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 264524,
-  "sha256": "1325ba7e2d759ac3b33aca8fb7e132798207e919f9468d69d464771174e1e901",
+  "size": 265322,
+  "sha256": "672b1afde90f337a85f23de809b305e09cd4a23f1f35439c4e54d9f8788f8698",
   "parts": [
     "part-000",
     "part-001"
   ],
   "id": "redline",
-  "version": "2.1.3",
-  "compiled_version": "2.1.3-ko.1",
-  "common_sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
-  "source_commit": "23e128f+891d615",
-  "source_hash": "05438c3e5854665af748eb621e561fba5af8f8e6ef327230a58f5a9b987ebe46"
+  "version": "2.1.10",
+  "compiled_version": "2.1.10-ko.1",
+  "common_sha256": "a08f21072310d9538981c1738e3c6097c53f532d4b081fe11a2a13c57f2baf5c",
+  "source_commit": "e8231e1",
+  "source_hash": "b387c494416007b342bd185e9aba803a1e1268b14232219b399e6ea7cac10984"
 }

@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 73507,
-  "sha256": "8fa44e6bdad009e278c2ea54ef9e08acc22a8ef13368df251912b1516acd3993",
+  "size": 73517,
+  "sha256": "09eab2fd31cd68986d2e67e20123527527feef7e6b217f2f58d3637d5026bed7",
   "parts": [
     "part-000"
   ],
   "id": "car_vitals",
-  "version": "2.28.2",
-  "compiled_version": "2.28.2-ko.1",
-  "common_sha256": "55dc2aece47381fdf30af157b028824668950723e11b6555bee155ff43e31138",
-  "source_commit": "23e128f+891d615",
-  "source_hash": "0223e8da6ca9690a160c62b8703d166d678fa2f69f5f546cd274646b9eb08177"
+  "version": "2.28.6",
+  "compiled_version": "2.28.6-ko.1",
+  "common_sha256": "a08f21072310d9538981c1738e3c6097c53f532d4b081fe11a2a13c57f2baf5c",
+  "source_commit": "e8231e1",
+  "source_hash": "36d3921435e463f6b09bd294c223c22f0cac8f901fa53cc5e34fb1d2544c1af4"
 }
