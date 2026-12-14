@@ -3661,7 +3661,7 @@ New part	새 부품
 Record a CSV of each drive	주행마다 CSV 기록
 The drive before	직전 주행
 Cold starts	냉간 시동
-# appsKOR_fork e8231e1 (2026-12): strings the zh catalogs gained
+# Fault descriptions and other strings the zh catalogs gained
 control unit(s) - press again within 5 s	개 제어기 - 5초 안에 다시 눌러 확인
 control unit(s) - scanning again	개 제어기 - 다시 진단 중
 Telematics: Mobile network connection limited	텔레매틱스: 이동통신 연결 제한됨
