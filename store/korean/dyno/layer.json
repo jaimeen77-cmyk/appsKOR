@@ -8,8 +8,8 @@
   ],
   "id": "dyno",
   "version": "1.6.15",
-  "compiled_version": "1.6.15-ko.1",
-  "common_sha256": "a08f21072310d9538981c1738e3c6097c53f532d4b081fe11a2a13c57f2baf5c",
-  "source_commit": "e8231e1",
-  "source_hash": "44821ed09205916d5d340cdc526566dd814a888bf2a30c68297d73ca7c9782d6"
+  "compiled_version": "1.6.15-ko.2",
+  "common_sha256": "a0e96048ffd33d6462cfa511b76deca206b014d29a0191d165816c641510f846",
+  "source_commit": "672dfd6",
+  "source_hash": "5d303d8f2fc0b0c726f07151d7ca0d320b2aa888ca7c4b9e9676b9ef8e61f52b"
 }

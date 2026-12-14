@@ -27,6 +27,10 @@ const LIVE = {
     0x4A36: () => [Date.now() % 7000 < 600 ? 1 : 0],             // knock detected
     0x4436: () => be(wave(9, 3300, 5200), 2),                     // oil pressure, absolute hPa
     0x411A: () => be(71 * 512, 2).concat(be(64 * 512, 2), be(412 * 3600, 4)),     // oil life left (%, %), engine hours on this oil (s)
+    // misfire counters, cylinders 1-6 (no unit: not answered otherwise), one cylinder a little ahead
+    0x4B23: () => be(0, 2), 0x4B24: () => be(1, 2), 0x4B25: () => be(0, 2), 0x4B30: () => be(4, 2), 0x4B31: () => be(0, 2), 0x4B32: () => be(1, 2),
+    0x5889: () => be(wave(6, 0.97, 1.03) / 0.000244140625, 2),   // lambda, actual and target (x 1/4096)
+    0x5816: () => be(1 / 0.000244140625, 2),
 };
 // OBD service 01 PID -> data bytes
 const OBD = {
@@ -49,8 +53,10 @@ const BYTES = { u8: 1, s8: 1, u16: 2, s16: 2, u32: 4, s32: 4, f32: 4 };
 /** a catalog field's bytes for the value v (raw = (v - o) / k) */
 function encode(f, v) {
     if (f.t === 'f32') { const b = Buffer.alloc(4); b.writeFloatBE(v, 0); return Array.from(b); }
-    const n = BYTES[f.t] || 1, raw = Math.round((v - (f.o || 0)) / (f.k || 1));
-    return be(raw < 0 ? raw + Math.pow(256, n) : raw, n);
+    // held to what the field can carry (a u8 at 0.5 °C from -40 ends at 87.5 °C), so a value never wraps
+    const n = BYTES[f.t] || 1, top = Math.pow(256, n), signed = f.t[0] === 's';
+    const raw = Math.min(signed ? top / 2 - 1 : top - 1, Math.max(signed ? -top / 2 : 0, Math.round((v - (f.o || 0)) / (f.k || 1))));
+    return be(raw < 0 ? raw + top : raw, n);
 }
 /** a believable reply's data for a catalog entry (null: none of its values has a unit known here) */
 function believable(id, e) {

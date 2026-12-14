@@ -8,8 +8,8 @@
   ],
   "id": "gforce",
   "version": "1.7.8",
-  "compiled_version": "1.7.8-ko.1",
-  "common_sha256": "a08f21072310d9538981c1738e3c6097c53f532d4b081fe11a2a13c57f2baf5c",
-  "source_commit": "e8231e1",
-  "source_hash": "9d1c79bb9fa2f3773a8cec4ac6352a90884e354d323a9178dd699d96b2cd353b"
+  "compiled_version": "1.7.8-ko.2",
+  "common_sha256": "a0e96048ffd33d6462cfa511b76deca206b014d29a0191d165816c641510f846",
+  "source_commit": "672dfd6",
+  "source_hash": "6a2d4450757ad95819f888da311025422ed76941fd6efda5d095996d51cbd066"
 }

@@ -63,8 +63,8 @@
   ],
   "id": "doom",
   "version": "1.7.33",
-  "compiled_version": "1.7.33-ko.1",
-  "common_sha256": "a08f21072310d9538981c1738e3c6097c53f532d4b081fe11a2a13c57f2baf5c",
-  "source_commit": "e8231e1",
-  "source_hash": "875ae7dfd289ce315644def13a71fdf1fbeb1277eeb595b1315d6536a923c7d0"
+  "compiled_version": "1.7.33-ko.2",
+  "common_sha256": "a0e96048ffd33d6462cfa511b76deca206b014d29a0191d165816c641510f846",
+  "source_commit": "672dfd6",
+  "source_hash": "489bc428e47d06a8ab9f418340812ebd7b9312225a39168173bbabaacdf74eeb"
 }
