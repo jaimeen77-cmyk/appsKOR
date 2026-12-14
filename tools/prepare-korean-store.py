@@ -127,6 +127,9 @@ def car_build(app):
                         'apps/' + app] + CAR_SHARED)
 
 
+KO_REVISION = json.loads((ROOT / 'kit/tools/locale-revisions.json').read_text()).get('ko', 1)
+
+
 def prepare(dist, source):
     # Validate every staged app before replacing any published layer.
     apps = {}
@@ -141,7 +144,7 @@ def prepare(dist, source):
         stage = dist / app / 'source'
         localized = json.loads((stage / 'javascript/kit/app-spec.json').read_text())
         locale = json.loads((stage / 'javascript/kit/locale.json').read_text())
-        if locale['language'] != 'ko' or localized['version'] != original['version'] + '-ko.1':
+        if locale['language'] != 'ko' or localized['version'] != original['version'] + '-ko.' + str(KO_REVISION):
             raise ValueError('Missing/stale Korean build: ' + app)
         files = {}
         for p in sorted(stage.rglob('*')):

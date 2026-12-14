@@ -8,8 +8,8 @@
   ],
   "id": "brake_test",
   "version": "1.5.34",
-  "compiled_version": "1.5.34-ko.1",
-  "common_sha256": "a08f21072310d9538981c1738e3c6097c53f532d4b081fe11a2a13c57f2baf5c",
-  "source_commit": "e8231e1",
-  "source_hash": "c938d9c01c4ad32e44016e38e20664280c9c4bbaaf8fcc5ab158c6c786d79290"
+  "compiled_version": "1.5.34-ko.2",
+  "common_sha256": "a0e96048ffd33d6462cfa511b76deca206b014d29a0191d165816c641510f846",
+  "source_commit": "672dfd6",
+  "source_hash": "2e04623bf5c99b87af22c4e5f61678015964dcc0669cc20eac739b0c1bed5a8b"
 }
