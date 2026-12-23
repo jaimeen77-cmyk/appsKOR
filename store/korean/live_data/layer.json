@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 123375,
-  "sha256": "b9d2e3eeb6db1a585729e8650b51e9835661211f91fe411bc9003d82b8d516b1",
+  "size": 136385,
+  "sha256": "e2087303296f416233d2a69457e11f3be83df7ee6412364832a54a826ff81c5b",
   "parts": [
     "part-000"
   ],
   "id": "live_data",
-  "version": "1.2.19",
-  "compiled_version": "1.2.19-ko.2",
-  "common_sha256": "a0e96048ffd33d6462cfa511b76deca206b014d29a0191d165816c641510f846",
-  "source_commit": "672dfd6",
-  "source_hash": "bf31242bdb776e9217e2abeb0451f4bcb7436f1f293098e7245d3d80b24b887d"
+  "version": "1.2.25",
+  "compiled_version": "1.2.25-ko.2",
+  "common_sha256": "47ef9cd8b41f6c97c3255ff11043d8589173fe08473d87910286704b173c5a6c",
+  "source_commit": "9479eb59d2498c10fb4b857d121826ac74d78cff",
+  "source_hash": "4ceb970531b825e20c2569274bfe9a3e6c9692a286e6ab801aa7b91a0a428924"
 }

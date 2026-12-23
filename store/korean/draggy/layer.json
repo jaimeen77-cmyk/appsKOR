@@ -2,14 +2,14 @@
   "schema": 1,
   "language": "ko",
   "size": 57088,
-  "sha256": "c47b649d2af1642f40d420293b7fd3ca725a698fefc2a0134639bb7c66158ef8",
+  "sha256": "92cb40a2edce8822c86b56dadce5b5881b9897d06b2aaa73239f3bffaf156537",
   "parts": [
     "part-000"
   ],
   "id": "draggy",
-  "version": "2.7.15",
-  "compiled_version": "2.7.15-ko.2",
-  "common_sha256": "a0e96048ffd33d6462cfa511b76deca206b014d29a0191d165816c641510f846",
-  "source_commit": "672dfd6",
-  "source_hash": "9c8effc135578f6a3274a1444945cee3ad6fa7ff8881197c18d7556421090213"
+  "version": "2.7.17",
+  "compiled_version": "2.7.17-ko.2",
+  "common_sha256": "47ef9cd8b41f6c97c3255ff11043d8589173fe08473d87910286704b173c5a6c",
+  "source_commit": "9479eb59d2498c10fb4b857d121826ac74d78cff",
+  "source_hash": "714806fee4666eb5375ad64b9c3e699b57dffd6c0bf3ae89866f3e3ad8054907"
 }
