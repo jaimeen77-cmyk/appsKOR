@@ -2,14 +2,14 @@
   "schema": 1,
   "language": "ko",
   "size": 54634,
-  "sha256": "672a05e579eac18b1a92605c770d0d0dec8252504a702ffef100451c7a55de7f",
+  "sha256": "b569e8e4058dd5e07915f81fd35757f968b2e56f31741863d9568362f1aa7480",
   "parts": [
     "part-000"
   ],
   "id": "warmup",
-  "version": "1.12.13",
-  "compiled_version": "1.12.13-ko.2",
-  "common_sha256": "a0e96048ffd33d6462cfa511b76deca206b014d29a0191d165816c641510f846",
-  "source_commit": "672dfd6",
-  "source_hash": "8d1c4c65eb504beeda2fcfad3fdfc188a64be64a4cf48973d11d75ef2ce31100"
+  "version": "1.12.15",
+  "compiled_version": "1.12.15-ko.2",
+  "common_sha256": "47ef9cd8b41f6c97c3255ff11043d8589173fe08473d87910286704b173c5a6c",
+  "source_commit": "9479eb59d2498c10fb4b857d121826ac74d78cff",
+  "source_hash": "4aa414988fc0bec8864262a6088c91ce24279b4c87a80b0ced8347fe98d37d04"
 }

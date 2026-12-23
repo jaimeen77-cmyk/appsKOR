@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "language": "ko",
-  "size": 51566,
-  "sha256": "d81714b92bc1b0a7ca7cceec29e6a3c8e36bf1303a69f8477f30dcd1b66dac98",
+  "size": 51565,
+  "sha256": "5c8a96273f6f9116e6cd1dca3110c7dfe645f554788a1d30bea4f937d0c876ae",
   "parts": [
     "part-000"
   ],
   "id": "gforce",
-  "version": "1.7.8",
-  "compiled_version": "1.7.8-ko.2",
-  "common_sha256": "a0e96048ffd33d6462cfa511b76deca206b014d29a0191d165816c641510f846",
-  "source_commit": "672dfd6",
-  "source_hash": "6a2d4450757ad95819f888da311025422ed76941fd6efda5d095996d51cbd066"
+  "version": "1.7.9",
+  "compiled_version": "1.7.9-ko.2",
+  "common_sha256": "47ef9cd8b41f6c97c3255ff11043d8589173fe08473d87910286704b173c5a6c",
+  "source_commit": "9479eb59d2498c10fb4b857d121826ac74d78cff",
+  "source_hash": "6039ecbc087d8989f2253215c0e0fcf978368797f769b710d8f313eeab9380e2"
 }
